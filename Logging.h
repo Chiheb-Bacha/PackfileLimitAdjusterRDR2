@@ -6,4 +6,3 @@ std::string_view LOGFILE = "PackfileLimitAdjusterRDR2.log";
 
 void Logging(std::string msg);
 void ClearLog();
-void FatalErrorExit();

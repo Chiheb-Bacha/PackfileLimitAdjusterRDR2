@@ -1,10 +1,3 @@
-//
-// Copyright (C) 2015 crosire & kagikn & contributors
-// Copyright (C) 2025 Chiheb-Bacha
-// License: https://github.com/scripthookvdotnet/scripthookvdotnet#license
-// Source: https://github.com/Chiheb-Bacha/ScriptHookVDotNetEnhanced/blob/main/source/core/MemScanner.cs
-//
-
 #include "pch.h"
 #include "MemScanner.h"
 #include <vector>
@@ -17,6 +10,7 @@
 #include "Logging.h"
 #include <algorithm>
 #include <array>
+#include "Game.h"
 
 namespace MemScanner
 {
@@ -139,7 +133,7 @@ namespace MemScanner
 
         if (!address) {
             Logging("Pattern not found: " + patternStr);
-            MemScanner::notFound = true;
+            notFound = true;
         }
 
         return address;
